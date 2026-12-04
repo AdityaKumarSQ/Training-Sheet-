@@ -1,0 +1,4 @@
+Hello ,
+My name is Aditya Kumar 
+I am a new Joinee in Speqto Technology
+role : node.js developer role   
