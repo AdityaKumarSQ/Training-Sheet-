@@ -3,23 +3,3 @@
   "age": 25,
   "city": "Noida"
 }
-{
-  "name": "Aditya",
-  "age": 25,
-  "city": "Noida"
-}
-{
-  "name": "Aditya",
-  "age": 25,
-  "city": "Noida"
-}
-{
-  "name": "Aditya",
-  "age": 25,
-  "city": "Noida"
-}
-{
-  "name": "Aditya",
-  "age": 25,
-  "city": "Noida"
-}
